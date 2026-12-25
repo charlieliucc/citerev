@@ -25,7 +25,7 @@ citerev/                 # 产品官网（本仓库）
 
 ## 历史提交与安装包
 
-本仓库保留拆分前的提交、标签和 [历史 Releases](https://github.com/charlieliucc/citerev/releases)，旧安装包及其下载地址继续保留。当前分支仅维护产品官网，后续桌面版本在 [`citerev-desktop`](https://github.com/charlieliucc/citerev-desktop) 发布。新仓库尚未发布安装包时，官网下载入口继续指向历史 Releases。
+本仓库保留拆分前的提交、标签和 [历史 Releases](https://github.com/charlieliucc/citerev/releases)，旧安装包及其下载地址继续保留。当前分支仅维护产品官网，后续桌面版本在 [`citerev-desktop`](https://github.com/charlieliucc/citerev-desktop) 发布。官网下载入口指向[桌面版 2.0.0](https://github.com/charlieliucc/citerev-desktop/releases/tag/v2.0.0)。
 
 ## 本地预览
 
