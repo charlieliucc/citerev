@@ -1,13 +1,14 @@
 # OS files
 .DS_Store
-**/.DS_Store
 
-# Build artifacts (macOS Swift)
-macOS/.build/
-**/.build/
-
-# Node / Electron
+# Local dependencies and build artifacts
 node_modules/
+out/
 dist/
-*.log
-macOS/Makefile
+.web-staging/
+*.app/
+*.dmg
+*.exe
+*.msi
+*.pkg
+*.zip
